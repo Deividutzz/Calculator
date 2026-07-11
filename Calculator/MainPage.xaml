@@ -1,0 +1,52 @@
+<Page x:Class="Calculator.MainPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    
+    <Page.Resources>
+        
+        <Style TargetType="Button" BasedOn="{StaticResource MainButtonStyle}"/>
+        
+    </Page.Resources>
+    
+    <Border Height="726" Width="326"
+            BorderBrush="DarkBlue"
+            BorderThickness="3"
+            Background="BlueViolet"
+            Margin="100">
+        
+        <WrapPanel Orientation="Horizontal" >
+            
+            <Grid Height="240" Width="320">
+                <Label Content="Standard Calculator &#x1f5a9;" FontSize="28" FontFamily="Comic Sans MS" Foreground="AliceBlue"/>
+            </Grid>
+            
+            <Button Content="%"/>
+            <Button Content="CE"/>
+            <Button Content="C"/>
+            <Button Content="⌫"/>
+            <Button Content="¹/x"/>
+            <Button Content="x²"/>
+            <Button Content="&#8730;x"/>
+            <Button Content="÷"/>
+            <Button Content="7"/>
+            <Button Content="8"/>
+            <Button Content="9"/>
+            <Button Content="×"/>
+            <Button Content="4"/>
+            <Button Content="5"/>
+            <Button Content="6"/>
+            <Button Content="-"/>
+            <Button Content="1"/>
+            <Button Content="2"/>
+            <Button Content="3"/>
+            <Button Content="+"/>
+            <Button Content="±"/>
+            <Button Content="0"/>
+            <Button Content="."/>
+            <Button Content="="/>
+            
+        </WrapPanel>
+        
+    </Border>
+    
+</Page>
